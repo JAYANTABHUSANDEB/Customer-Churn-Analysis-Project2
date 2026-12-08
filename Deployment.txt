@@ -1,0 +1,16 @@
+From the repository root, create and activate a Python virtual environment.
+
+python -m venv .venv
+
+On Windows PowerShell:
+.venv\Scripts\Activate.ps1
+
+On macOS or Linux:
+source .venv/bin/activate
+
+Install the project dependencies and launch the app.
+
+python -m pip install -r requirements.txt
+python -m streamlit run streamlit_app.py
+
+Open the local URL printed in the terminal.
